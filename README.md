@@ -10,7 +10,7 @@ Make sure you have Python installed on your machine, you download the installer 
 
 ## Clone the repository
 ```
-git clone https://github.com/NoAssosciation/discord-keylogger.git
+git clone https://github.com/ProbablyZenny/discord-keylogger.git
 ```
 Or you can download the [zip file](https://github.com/ProbablyZenny/discord-keylogger/archive/refs/heads/main.zip) from the repository website.
 
